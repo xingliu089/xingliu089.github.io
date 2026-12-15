@@ -27,7 +27,15 @@ function richBody(value){
 }
 function render(){
  document.documentElement.lang=lang==='zh'?'zh-CN':'en';
- document.title=lang==='zh'?'刘行 — 个人网站':'Xing Liu — Personal Website';
+ const name = site.text.displayName?.[lang === 'zh' ? 1 : 0]
+    || (lang === 'zh' ? '刘行' : 'Xing Liu');
+document.title = name + (lang === 'zh'
+    ? ' — 个人网站'
+    : ' — Personal Website');
+ $('.brand').firstChild.nodeValue = name;
+ $('.hero-copy h1').firstChild.nodeValue = name;
+ $('.cv-print-name').textContent = name;
+ $('#year').parentElement.lastChild.nodeValue = ' ' + name;
  $$('[data-i]').forEach(n=>n.textContent=t(n.dataset.i));
  $$('[data-lang]').forEach(n=>n.setAttribute('aria-pressed',String(n.dataset.lang===lang)));
  $('#navigation').setAttribute('aria-label',t('navLabel'));$('.language').setAttribute('aria-label',t('languageLabel'));$('.brand').setAttribute('aria-label',t('homeLabel'));$('#lightbox').setAttribute('aria-label',t('dialogLabel'));$('.dialog-close').setAttribute('aria-label',t('close'));updateMenuLabel();
