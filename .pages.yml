@@ -2,369 +2,268 @@ media:
   input: assets
   output: /assets
 content:
-- name: about
-  label: 个人简介 / About
-  type: file
-  path: data/about.json
-  format: json
-  fields:
-  - name: defaultLanguage
-    label: 默认语言
-    type: select
-    options:
-      values:
-      - value: en
-        label: English
-      - value: zh
-        label: 中文
-  - name: portrait
-    label: 个人照片
-    type: image
-  - name: heroLine
-    label: 首页标语
-    type: object
-    fields:
-    - name: en
-      label: English / 英文
-      type: string
-    - name: zh
-      label: 中文 / Chinese
-      type: string
-  - name: heroIntro
-    label: 首页简介
-    type: object
-    fields:
-    - name: en
-      label: English / 英文
-      type: text
-    - name: zh
-      label: 中文 / Chinese
-      type: text
-  - name: aboutLead
-    label: 关于我 — 开头
-    type: object
-    fields:
-    - name: en
-      label: English / 英文
-      type: text
-    - name: zh
-      label: 中文 / Chinese
-      type: text
-  - name: aboutText
-    label: 关于我 — 正文
-    type: object
-    fields:
-    - name: en
-      label: English / 英文
-      type: text
-    - name: zh
-      label: 中文 / Chinese
-      type: text
-  - name: facts
-    label: 个人信息卡片
-    type: object
-    list: true
-    fields:
-    - name: label
-      label: 项目
-      type: object
-      fields:
-      - name: en
-        label: English / 英文
-        type: string
-      - name: zh
-        label: 中文 / Chinese
-        type: string
-    - name: value
-      label: 内容
-      type: object
-      fields:
-      - name: en
-        label: English / 英文
-        type: string
-      - name: zh
-        label: 中文 / Chinese
-        type: string
-- name: research
-  label: 科研成果 / Research
-  type: file
-  path: data/research.json
-  format: json
-  fields:
-  - name: researchIntro
-    label: 科研简介
-    type: object
-    fields:
-    - name: en
-      label: English / 英文
-      type: text
-    - name: zh
-      label: 中文 / Chinese
-      type: text
-  - name: research
-    label: 研究项目
-    type: object
-    list: true
-    fields:
-    - name: tag
-      label: 分类
-      type: object
-      fields:
-      - name: en
-        label: English / 英文
-        type: string
-      - name: zh
-        label: 中文 / Chinese
-        type: string
-    - name: title
-      label: 标题
-      type: object
-      fields:
-      - name: en
-        label: English / 英文
-        type: string
-      - name: zh
-        label: 中文 / Chinese
-        type: string
-    - name: description
-      label: 介绍
-      type: object
-      fields:
-      - name: en
-        label: English / 英文
-        type: text
-      - name: zh
-        label: 中文 / Chinese
-        type: text
-  - name: publications
-    label: 论文
-    type: object
-    list: true
-    fields:
-    - name: title
-      label: 标题
-      type: object
-      fields:
-      - name: en
-        label: English / 英文
-        type: string
-      - name: zh
-        label: 中文 / Chinese
-        type: string
-    - name: detail
-      label: 作者、期刊、年份
-      type: object
-      fields:
-      - name: en
-        label: English / 英文
-        type: text
-      - name: zh
-        label: 中文 / Chinese
-        type: text
-    - name: url
-      label: 论文链接 / DOI
-      type: string
-- name: blog
-  label: 个人博客 / Journal
-  type: file
-  path: data/blog.json
-  format: json
-  fields:
-  - name: blogIntro
-    label: 博客简介
-    type: object
-    fields:
-    - name: en
-      label: English / 英文
-      type: text
-    - name: zh
-      label: 中文 / Chinese
-      type: text
-  - name: posts
-    label: 文章
-    type: object
-    list: true
-    fields:
-    - name: date
-      label: 发布日期
-      type: date
-      required: true
-      options:
-        format: yyyy-MM-dd
-    - name: category
-      label: 分类
-      type: object
-      fields:
-      - name: en
-        label: English / 英文
-        type: string
-      - name: zh
-        label: 中文 / Chinese
-        type: string
-    - name: title
-      label: 标题
-      type: object
-      fields:
-      - name: en
-        label: English / 英文
-        type: string
-      - name: zh
-        label: 中文 / Chinese
-        type: string
-    - name: body
-      label: 正文
-      type: object
-      fields:
-      - name: en
-        label: English / 英文
-        type: rich-text
-        options: &id001
-          format: html
-          media: false
-      - name: zh
-        label: 中文 / Chinese
-        type: rich-text
-        options: *id001
-- name: gallery
-  label: 摄影相册 / Gallery
-  type: file
-  path: data/gallery.json
-  format: json
-  fields:
-  - name: galleryIntro
-    label: 相册简介
-    type: object
-    fields:
-    - name: en
-      label: English / 英文
-      type: text
-    - name: zh
-      label: 中文 / Chinese
-      type: text
-  - name: gallery
-    label: 照片
-    type: object
-    list: true
-    fields:
-    - name: src
-      label: 上传或选择照片
-      type: image
-      required: true
-    - name: title
-      label: 照片标题
-      type: object
-      fields:
-      - name: en
-        label: English / 英文
-        type: string
-      - name: zh
-        label: 中文 / Chinese
-        type: string
-    - name: alt
-      label: 照片文字描述
-      type: object
-      fields:
-      - name: en
-        label: English / 英文
-        type: string
-      - name: zh
-        label: 中文 / Chinese
-        type: string
-- name: cv
-  label: 个人简历 / CV
-  type: file
-  path: data/cv.json
-  format: json
-  fields:
-  - name: cvFile
-    label: 上传简历 PDF
+  - name: about
     type: file
-    options:
-      extensions:
-      - pdf
-  - name: education
-    label: 教育经历
-    type: object
-    list: true
+    path: data/about.json
     fields:
-    - name: period
-      label: 时间
-      type: object
-      fields:
-      - name: en
-        label: English / 英文
+      - name: defaultLanguage
+        type: select
+        options:
+          values:
+            - value: en
+              label: English
+            - value: zh
+              label: Chinese
+      - name: portrait
+        type: image
+      - name: heroLine
+        type: object
+        fields:
+          - name: en
+            type: string
+          - name: zh
+            type: string
+      - name: heroIntro
+        type: object
+        fields:
+          - name: en
+            type: text
+          - name: zh
+            type: text
+      - name: aboutLead
+        type: object
+        fields:
+          - name: en
+            type: text
+          - name: zh
+            type: text
+      - name: aboutText
+        type: object
+        fields:
+          - name: en
+            type: text
+          - name: zh
+            type: text
+      - name: facts
+        type: object
+        list: true
+        fields:
+          - name: label
+            type: object
+            fields:
+              - name: en
+                type: string
+              - name: zh
+                type: string
+          - name: value
+            type: object
+            fields:
+              - name: en
+                type: string
+              - name: zh
+                type: string
+  - name: research
+    type: file
+    path: data/research.json
+    fields:
+      - name: researchIntro
+        type: object
+        fields:
+          - name: en
+            type: text
+          - name: zh
+            type: text
+      - name: research
+        type: object
+        list: true
+        fields:
+          - name: tag
+            type: object
+            fields:
+              - name: en
+                type: string
+              - name: zh
+                type: string
+          - name: title
+            type: object
+            fields:
+              - name: en
+                type: string
+              - name: zh
+                type: string
+          - name: description
+            type: object
+            fields:
+              - name: en
+                type: text
+              - name: zh
+                type: text
+      - name: publications
+        type: object
+        list: true
+        fields:
+          - name: title
+            type: object
+            fields:
+              - name: en
+                type: string
+              - name: zh
+                type: string
+          - name: detail
+            type: object
+            fields:
+              - name: en
+                type: text
+              - name: zh
+                type: text
+          - name: url
+            type: string
+  - name: blog
+    type: file
+    path: data/blog.json
+    fields:
+      - name: blogIntro
+        type: object
+        fields:
+          - name: en
+            type: text
+          - name: zh
+            type: text
+      - name: posts
+        type: object
+        list: true
+        fields:
+          - name: date
+            type: date
+            required: true
+            options:
+              format: yyyy-MM-dd
+          - name: category
+            type: object
+            fields:
+              - name: en
+                type: string
+              - name: zh
+                type: string
+          - name: title
+            type: object
+            fields:
+              - name: en
+                type: string
+              - name: zh
+                type: string
+          - name: body
+            type: object
+            fields:
+              - name: en
+                type: rich-text
+                options:
+                  format: html
+                  media: false
+              - name: zh
+                type: rich-text
+                options:
+                  format: html
+                  media: false
+  - name: gallery
+    type: file
+    path: data/gallery.json
+    fields:
+      - name: galleryIntro
+        type: object
+        fields:
+          - name: en
+            type: text
+          - name: zh
+            type: text
+      - name: gallery
+        type: object
+        list: true
+        fields:
+          - name: src
+            type: image
+            required: true
+          - name: title
+            type: object
+            fields:
+              - name: en
+                type: string
+              - name: zh
+                type: string
+          - name: alt
+            type: object
+            fields:
+              - name: en
+                type: string
+              - name: zh
+                type: string
+  - name: cv
+    type: file
+    path: data/cv.json
+    fields:
+      - name: cvFile
+        type: file
+        options:
+          extensions:
+            - pdf
+      - name: education
+        type: object
+        list: true
+        fields:
+          - name: period
+            type: object
+            fields:
+              - name: en
+                type: string
+              - name: zh
+                type: string
+          - name: school
+            type: object
+            fields:
+              - name: en
+                type: string
+              - name: zh
+                type: string
+          - name: detail
+            type: object
+            fields:
+              - name: en
+                type: text
+              - name: zh
+                type: text
+      - name: skills
+        type: object
+        list: true
+        fields:
+          - name: en
+            type: string
+          - name: zh
+            type: string
+  - name: contact
+    type: file
+    path: data/contact.json
+    fields:
+      - name: contactLead
+        type: object
+        fields:
+          - name: en
+            type: string
+          - name: zh
+            type: string
+      - name: contactText
+        type: object
+        fields:
+          - name: en
+            type: text
+          - name: zh
+            type: text
+      - name: email
         type: string
-      - name: zh
-        label: 中文 / Chinese
-        type: string
-    - name: school
-      label: 学校 / 专业
-      type: object
-      fields:
-      - name: en
-        label: English / 英文
-        type: string
-      - name: zh
-        label: 中文 / Chinese
-        type: string
-    - name: detail
-      label: 详细信息
-      type: object
-      fields:
-      - name: en
-        label: English / 英文
-        type: text
-      - name: zh
-        label: 中文 / Chinese
-        type: text
-  - name: skills
-    label: 专业技能
-    type: object
-    list: true
-    fields:
-    - name: en
-      label: English / 英文
-      type: string
-    - name: zh
-      label: 中文 / Chinese
-      type: string
-- name: contact
-  label: 联系方式 / Contact
-  type: file
-  path: data/contact.json
-  format: json
-  fields:
-  - name: contactLead
-    label: 联系标语
-    type: object
-    fields:
-    - name: en
-      label: English / 英文
-      type: string
-    - name: zh
-      label: 中文 / Chinese
-      type: string
-  - name: contactText
-    label: 联系说明
-    type: object
-    fields:
-    - name: en
-      label: English / 英文
-      type: text
-    - name: zh
-      label: 中文 / Chinese
-      type: text
-  - name: email
-    label: 公开邮箱
-    type: string
-  - name: links
-    label: 外部链接
-    type: object
-    list: true
-    fields:
-    - name: label
-      label: 链接名称
-      type: string
-    - name: url
-      label: 链接地址
-      type: string
+      - name: links
+        type: object
+        list: true
+        fields:
+          - name: label
+            type: string
+          - name: url
+            type: string
