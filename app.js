@@ -27,7 +27,7 @@ function richBody(value){
 }
 function render(){
  document.documentElement.lang=lang==='zh'?'zh-CN':'en';
- document.title=lang==='zh'?'Xing Liu — 个人网站':'Xing Liu — Personal Website';
+ document.title=lang==='zh'?'刘行 — 个人网站':'Xing Liu — Personal Website';
  $$('[data-i]').forEach(n=>n.textContent=t(n.dataset.i));
  $$('[data-lang]').forEach(n=>n.setAttribute('aria-pressed',String(n.dataset.lang===lang)));
  $('#navigation').setAttribute('aria-label',t('navLabel'));$('.language').setAttribute('aria-label',t('languageLabel'));$('.brand').setAttribute('aria-label',t('homeLabel'));$('#lightbox').setAttribute('aria-label',t('dialogLabel'));$('.dialog-close').setAttribute('aria-label',t('close'));updateMenuLabel();
