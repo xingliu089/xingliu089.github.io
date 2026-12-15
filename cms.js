@@ -3,7 +3,7 @@ window.loadCMSContent = async function () {
   const site = window.SITE;
   if (location.protocol === 'file:') return; // original content for offline preview
   const sections = {
-    about: {values:['defaultLanguage','portrait','facts'], text:['heroLine','heroIntro','aboutLead','aboutText']},
+    about: {values:['defaultLanguage','portrait','facts'], text:['displayName','heroLine','heroIntro','aboutLead','aboutText']},
     research: {values:['research','publications'], text:['researchIntro']},
     blog: {values:['posts'], text:['blogIntro']},
     gallery: {values:['gallery'], text:['galleryIntro']},
