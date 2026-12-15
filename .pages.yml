@@ -2,10 +2,20 @@ media:
   input: assets
   output: /assets
 content:
-  - name: about
+    - name: about
     type: file
     path: data/about.json
     fields:
+      - name: displayName
+        label: 个人姓名 / Name
+        type: object
+        fields:
+          - name: en
+            label: 英文姓名
+            type: string
+          - name: zh
+            label: 中文姓名
+            type: string
       - name: defaultLanguage
         type: select
         options:
