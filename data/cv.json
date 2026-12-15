@@ -1,0 +1,59 @@
+{
+  "cvFile": "",
+  "education": [
+    {
+      "period": {
+        "en": "Master’s studies",
+        "zh": "硕士阶段"
+      },
+      "school": {
+        "en": "Cornell University",
+        "zh": "康奈尔大学"
+      },
+      "detail": {
+        "en": "Soil & Crop Sciences · Plant molecular physiology",
+        "zh": "土壤与作物科学 · 植物分子生理学"
+      }
+    },
+    {
+      "period": {
+        "en": "Undergraduate studies",
+        "zh": "本科阶段"
+      },
+      "school": {
+        "en": "Agronomy",
+        "zh": "农学"
+      },
+      "detail": {
+        "en": "Academic training in crop and agricultural sciences",
+        "zh": "作物与农业科学相关专业训练"
+      }
+    }
+  ],
+  "skills": [
+    {
+      "en": "Molecular biology",
+      "zh": "分子生物学"
+    },
+    {
+      "en": "qRT-PCR",
+      "zh": "qRT-PCR"
+    },
+    {
+      "en": "Yeast functional assays",
+      "zh": "酵母功能实验"
+    },
+    {
+      "en": "Confocal microscopy",
+      "zh": "共聚焦显微成像"
+    },
+    {
+      "en": "Plant physiology",
+      "zh": "植物生理学"
+    },
+    {
+      "en": "R / JMP",
+      "zh": "R / JMP"
+    }
+  ]
+}

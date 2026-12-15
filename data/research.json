@@ -1,0 +1,51 @@
+{
+  "research": [
+    {
+      "tag": {
+        "en": "01 / Mineral nutrition",
+        "zh": "01 / 矿质营养"
+      },
+      "title": {
+        "en": "Mitochondrial copper transport",
+        "zh": "线粒体铜转运"
+      },
+      "description": {
+        "en": "Investigating the roles of PHT3-family transporters in Arabidopsis and their contributions to mitochondrial copper homeostasis.",
+        "zh": "研究拟南芥 PHT3 家族转运蛋白及其在线粒体铜稳态中的作用。"
+      }
+    },
+    {
+      "tag": {
+        "en": "02 / Gene regulation",
+        "zh": "02 / 基因调控"
+      },
+      "title": {
+        "en": "Copper–iron crosstalk",
+        "zh": "铜铁营养互作"
+      },
+      "description": {
+        "en": "Exploring how transcriptional regulation coordinates copper and iron homeostasis in plants under nutrient stress.",
+        "zh": "探索营养胁迫下植物如何通过转录调控协调铜与铁的稳态。"
+      }
+    },
+    {
+      "tag": {
+        "en": "03 / Stress biology",
+        "zh": "03 / 逆境生物学"
+      },
+      "title": {
+        "en": "Root responses to drought",
+        "zh": "根系干旱响应"
+      },
+      "description": {
+        "en": "Previous work on root suberin formation and its transcriptional regulation in Brachypodium, with an interest in crop resilience.",
+        "zh": "曾开展短柄草根系木栓质形成及其转录调控研究，关注作物抗逆性。"
+      }
+    }
+  ],
+  "publications": [],
+  "researchIntro": {
+    "en": "My work connects molecular mechanisms with plant nutrition, physiology, and adaptation.",
+    "zh": "我的研究将分子机制与植物营养、生理及环境适应联系起来。"
+  }
+}
