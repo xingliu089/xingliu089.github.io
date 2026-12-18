@@ -11,6 +11,8 @@ window.loadCMSContent = async function () {
     contact: {values:['email','links'], text:['contactLead','contactText']}
   };
   await Promise.all(Object.entries(sections).map(async ([key, spec]) => {
+    const page = document.body.dataset.page;
+    if (key !== 'about' && key !== (page === 'home' ? 'contact' : page)) return;
     try {
       const response = await fetch('data/' + key + '.json', {cache:'no-cache'});
       if (!response.ok) throw new Error('HTTP ' + response.status);
