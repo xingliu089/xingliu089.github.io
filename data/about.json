@@ -1,7 +1,7 @@
 {
   "displayName": {
     "en": "Xing Liu",
-    "zh": "刘行"
+    "zh": "刘 行"
   },
   "defaultLanguage": "en",
   "portrait": "/assets/Xing Poster Photo.jpg",
@@ -14,43 +14,11 @@
     "zh": "植物科学研究者。这里是我的个人空间，用来记录科研与日常生活。"
   },
   "aboutLead": {
-    "en": "Hi, I’m Xing Liu. My curiosity about plants brought me from agronomy to molecular research at Cornell University.",
-    "zh": "你好，我是刘行。对植物的好奇心，让我从农学走向康奈尔大学的分子生物学研究。"
+    "en": "Xing Liu grew up in Shajian, a town in Zhangzhou, Fujian Province, China. He graduated from Zhangzhou No. 1 High School and earned his bachelor’s degree from the College of Agronomy at Northwest A&F University. He subsequently obtained his master’s degree from the School of Integrative Plant Science at Cornell University, where he studied the molecular mechanisms regulating copper and iron homeostasis in the model plant Arabidopsis thaliana under the supervision of Professor Olena Vatamaniuk.",
+    "zh": "刘行，在漳州市沙建镇长大，高中毕业于漳州市第一中学，大学毕业于西北农林科技大学农学院，硕士毕业于康奈尔大学植物科学系，师从Olena Vatamaniuk教授，研究拟南芥（模式植物）中铜铁营养元素的调控机制。"
   },
   "aboutText": {
-    "en": "My research interests lie in how plants acquire nutrients, maintain cellular homeostasis, and adapt to environmental stress. Beyond science, this website is a place to collect ideas, record experiences, and share perspectives.",
-    "zh": "我的研究兴趣包括植物如何获取营养、维持细胞稳态以及适应环境胁迫。除了科研，我也希望在这里积累想法、记录经历与分享不同的视角。"
-  },
-  "facts": [
-    {
-      "label": {
-        "en": "Education",
-        "zh": "教育背景"
-      },
-      "value": {
-        "en": "Cornell University",
-        "zh": "康奈尔大学"
-      }
-    },
-    {
-      "label": {
-        "en": "Field",
-        "zh": "研究领域"
-      },
-      "value": {
-        "en": "Plant molecular physiology",
-        "zh": "植物分子生理学"
-      }
-    },
-    {
-      "label": {
-        "en": "Interests",
-        "zh": "研究兴趣"
-      },
-      "value": {
-        "en": "Plant nutrition & stress biology",
-        "zh": "植物营养与逆境生物学"
-      }
-    }
-  ]
+    "en": "I aim to make research in agriculture and plant science accessible and easy to understand for everyone.",
+    "zh": "我将用简单易懂的方式科普农业和植物科学的研究。"
+  }
 }
