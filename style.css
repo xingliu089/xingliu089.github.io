@@ -205,3 +205,10 @@ html[lang|=zh] :is(.hero h1,.section-heading h1,.brand) { letter-spacing:0; }
   main.wrap {width:100%;}
   body[data-page="cv"] #cv {padding:0;}
 }
+.about-body {
+    grid-template-columns: 1fr;
+}
+
+.facts {
+    display: none;
+}
