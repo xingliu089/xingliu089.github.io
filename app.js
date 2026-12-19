@@ -36,6 +36,29 @@ function render(){
  if ($('.cv-print-name')) $('.cv-print-name').textContent = name;
  $('#year').parentElement.lastChild.nodeValue = ' ' + name;
  $$('[data-i]').forEach(n=>n.textContent=t(n.dataset.i));
+ const aboutLead = document.querySelector('[data-i="aboutLead"]');
+
+if (aboutLead) {
+    const name = "Olena Vatamaniuk";
+    const text = aboutLead.textContent;
+    const index = text.indexOf(name);
+
+    if (index !== -1) {
+        const link = document.createElement("a");
+
+        link.href = "https://cals.cornell.edu/people/olena-k-vatamaniuk";
+        link.textContent = name;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.className = "professor-link";
+
+        aboutLead.replaceChildren(
+            text.slice(0, index),
+            link,
+            text.slice(index + name.length)
+        );
+    }
+}
  $$('[data-lang]').forEach(n=>n.setAttribute('aria-pressed',String(n.dataset.lang===lang)));
  $('#navigation').setAttribute('aria-label',t('navLabel'));$('.language').setAttribute('aria-label',t('languageLabel'));$('.brand').setAttribute('aria-label',name+(lang==='zh'?' — 首页':' — Home'));$('#lightbox')?.setAttribute('aria-label',t('dialogLabel'));$('.dialog-close')?.setAttribute('aria-label',t('close'));updateMenuLabel();
  if($('#hero-art') && site.portrait){const url=safeURL(site.portrait);if(url){let img=$('#hero-art img');if(!img){img=el('img');img.src=url;img.addEventListener('error',()=>img.remove());$('#hero-art').append(img);}img.alt=t('portraitAlt');}}
