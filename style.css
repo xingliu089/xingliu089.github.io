@@ -212,3 +212,13 @@ html[lang|=zh] :is(.hero h1,.section-heading h1,.brand) { letter-spacing:0; }
 .facts {
     display: none;
 }
+
+.professor-link {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+.professor-link:hover {
+    text-decoration: underline;
+    text-underline-offset: 5px;
+}
